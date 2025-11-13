@@ -1,0 +1,6 @@
+GROQ_API_KEY = "your-secret-key"
+POPPLER_PATH = r"C:\path\to\poppler\bin"
+__pycache__/
+*.pyc
+.env
+uploads/
